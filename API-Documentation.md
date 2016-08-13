@@ -8,9 +8,13 @@ Welcome to the Misato API wiki page!
 | ![](https://img.shields.io/badge/stability%20-draft-yellow.svg?style=flat-square) | this spec is pending, waiting to be merged in our codebase |
 | ![](https://img.shields.io/badge/stability%20-stable-green.svg?style=flat-square) | this spec is stable, basically will not change |
 
-## Post to facebook
+- [Post to Facebook](#post-to-facebook)
+  - [Post message to Facebook](#post-message-to-facebook-apiv1post-message)
+  - [Reply message to specified post](#reply-message-to-specified-post-apiv1reply-messagepostid)
 
-#### Post message to facebook `/api/v1/post-message`
+## Post to Facebook
+
+#### Post message to Facebook `/api/v1/post-message`
 ![](https://img.shields.io/badge/stability%20-draft-yellow.svg?style=flat-square)
 ![](https://img.shields.io/badge/methods%20-POST-blue.svg?style=flat-square)
 The message theme is predefined and will be rendered in backend, and post to facebook in certain time interval.
@@ -23,7 +27,9 @@ The message theme is predefined and will be rendered in backend, and post to fac
 If success, it will return:
 ```json
 {
-  "success": true
+  "success": true,
+  "id": "post id",
+  "countdown":"Hr:Min:Sec.Millisec"
 }
 ```
 
