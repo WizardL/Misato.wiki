@@ -8,7 +8,9 @@ Welcome to the Misato API wiki page!
 | ![](https://img.shields.io/badge/stability%20-draft-yellow.svg?style=flat-square) | this spec is pending, waiting to be merged in our codebase |
 | ![](https://img.shields.io/badge/stability%20-stable-green.svg?style=flat-square) | this spec is stable, basically will not change |
 
-## Post message to facebook `/api/v1/post-message`
+## Post to facebook
+
+#### Post message to facebook `/api/v1/post-message`
 ![](https://img.shields.io/badge/stability%20-draft-yellow.svg?style=flat-square)
 ![](https://img.shields.io/badge/methods%20-POST-blue.svg?style=flat-square)
 The message theme is predefined and will be rendered in backend, and post to facebook in certain time interval.
@@ -25,7 +27,9 @@ If success, it will return:
 }
 ```
 
-## Reply message to specified post `/api/v1/reply-message/:postid`
+***
+
+#### Reply message to specified post `/api/v1/reply-message/:postid`
 ![](https://img.shields.io/badge/stability%20-draft-yellow.svg?style=flat-square)
 ![](https://img.shields.io/badge/methods%20-POST-blue.svg?style=flat-square)
 Reply message using the predefined role.
